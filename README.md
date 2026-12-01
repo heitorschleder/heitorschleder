@@ -7,7 +7,10 @@
 ###
 
 <p align="left"> <br><br><br>
-- degree in Data Science.<br>- front-end developer specializing in web development.<br>- currently studying mobile app development to expand expertise.<br>- Improving design and user experience skills for enhanced application interfaces.<br>- strong focus on modern technologies and user-centric design in web and mobile solutions.</p>
+- technologist degree in Data Science (Estácio, 2024).<br>
+- full stack developer at PrologApp: React on the web, Flutter on mobile, Java on the backend.<br>
+- 4 years shipping web, mobile and backend products.<br>
+- strong focus on performance and on the people who actually use what I build.</p>
 
 ###
 
@@ -74,11 +77,5 @@ GitHub Stats
 </div>
 
 ###
-
-<div align="center">
-  <a href="https://open.spotify.com/user/yw5ec8gk56keigiewe3bur5hc">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=yw5ec8gk56keigiewe3bur5hc&count=3" alt="Spotify recently played"  />
-  </a>
-</div>
 
 ###
